@@ -1,4 +1,4 @@
-# kARt — FPV robotic kart in Mixed Reality
+# kARt - FPV robotic kart in Mixed Reality
 
 A robotic kart driven in real time from a **Meta Quest 3S** in Mixed Reality. Thanks to passthrough the pilot keeps seeing the real room, with a first-person (FPV) video panel from the onboard camera and a telemetry HUD in front of them. Passthrough can be turned off to drive fully immersed in a virtual environment. The system follows the three-layer IoT architecture:
 
@@ -65,7 +65,7 @@ The script installs the packages and sets up the MQTT broker, the bridge and the
 | B | Emergency stop |
 | X | Passthrough on / off |
 
-**Node-RED** — on a laptop on the same network as the Pi:
+**Node-RED** - on a laptop on the same network as the Pi:
 
 ```bash
 cd code/nodered
@@ -75,7 +75,7 @@ npm start
 
 The dashboard is at `http://localhost:1880/dashboard/kart` and connects to the broker on the Pi.
 
-**Test without the headset** — from a computer on the same network as the Pi:
+**Test without the headset** - from a computer on the same network as the Pi:
 
 ```bash
 cd code/tools
@@ -83,7 +83,7 @@ python3 -m venv .venv && .venv/bin/pip install pyserial
 .venv/bin/python kart_console.py --udp <pi-address>
 ```
 
-**Managing the Pi and Node-RED** — a small menu to check the Pi's services, read their logs, grab a camera snapshot, reboot or shut down the Pi, and start or stop Node-RED:
+**Managing the Pi and Node-RED** - a small menu to check the Pi's services, read their logs, grab a camera snapshot, reboot or shut down the Pi, and start or stop Node-RED:
 
 ```bash
 python3 code/tools/kart_admin.py --host <ssh-host>
