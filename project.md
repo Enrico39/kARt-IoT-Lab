@@ -1,6 +1,6 @@
-# kARt — Kart robotico FPV in Mixed Reality
+# kARt: Kart robotico FPV in Mixed Reality
 
-**Lab of IoT — Università degli Studi di Salerno — A.A. 2026/2027**
+**Lab of IoT - Università degli Studi di Salerno - A.A. 2026/2027**
 
 kARt è un piccolo kart robotico che si guida indossando un **Meta Quest 3S**. Davanti al pilota compare uno schermo virtuale con il video in diretta dalla camera di bordo, come se fosse seduto al posto di guida; intorno, grazie al passthrough, continua a vedere la stanza reale e il kart stesso. Chi preferisce l'immersione totale può spegnere il passthrough con un tasto e ritrovarsi in un ambiente virtuale.
 
